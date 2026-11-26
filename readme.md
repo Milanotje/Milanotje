@@ -11,7 +11,7 @@
 
 - 👨‍💻 All of my projects are available at **[My Github](https://github.com/Milanotje)**
 
-- 📫 How to reach me on discord **Milanotje#6426** 
+- 📫 How to reach me on discord **Milanotje_** 
 
 - ⚡ Fun fact **I play games and go to the GYM very often.**
 
@@ -58,8 +58,7 @@
 <p align="left">
 
 <a href = "https://twitter.com/Milanotje1"><img src="https://img.icons8.com/fluent/48/000000/twitter.png"/></a>
-<a href = "https://www.instagram.com/Milanotje_/"><img src="https://img.icons8.com/fluent/48/000000/instagram-new.png"/></a>
-<a href = "https://www.youtube.com/channel/UCU2riWfzUpG5m7z5I5xqgBg"><img src="https://img.icons8.com/color/48/000000/youtube-play.png"/></a>
+<a href = "https://www.instagram.com/milanofso/"><img src="https://img.icons8.com/fluent/48/000000/instagram-new.png"/></a>
 <a href = "https://discord.gg/TdwSkSAXps"><img src="https://img.icons8.com/color/48/000000/discord-logo.png"/></a>
 
 </p>
